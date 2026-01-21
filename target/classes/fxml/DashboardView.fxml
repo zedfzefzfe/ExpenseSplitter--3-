@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane prefHeight="700.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.expenseshare.ui.controllers.DashboardController">
+   <left>
+       <fx:include source="Sidebar.fxml" />
+   </left>
+   
+   <center>
+      <StackPane>
+         <children>
+            <ScrollPane fitToWidth="true" style="-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;">
+               <content>
+                  <VBox spacing="40.0" fx:id="dashboardContainer">
+                     <padding>
+                        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+                     </padding>
+                     <children>
+                        <!-- Header Section -->
+                        <HBox alignment="CENTER_LEFT" spacing="20.0" fx:id="headerSection">
+                           <children>
+                              <VBox HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <Label text="Dashboard" styleClass="label-header" />
+                                    <Label text="Premium Analytics Overview" styleClass="label-subheader" style="-fx-font-weight: 500;" />
+                                 </children>
+                              </VBox>
+                              
+                              <HBox fx:id="headerActionsContainer" alignment="CENTER_RIGHT" spacing="15.0">
+                                 <!-- Notifications and Settings will be added here -->
+                              </HBox>
+                              
+                              <Button fx:id="addExpenseButton" text="Add Expense" styleClass="button-primary" onAction="#handleAddExpense">
+                                 <graphic>
+                                     <FontIcon iconLiteral="fas-plus" iconColor="white" iconSize="14"/>
+                                 </graphic>
+                              </Button>
+                           </children>
+                        </HBox>
+                        
+                        <!-- Advanced Filter Bar Container -->
+                        <VBox fx:id="filterBarContainer" />
+                        
+                        <!-- 1. Hero Stats Row -->
+                        <HBox fx:id="statsContainer" spacing="24.0" />
+                        
+                        <!-- 2. Charts Row (Interactive Donut + Smart Insights) -->
+                        <HBox fx:id="chartsContainer" spacing="24.0" alignment="TOP_CENTER" />
+                        
+                        <!-- 3. Detailed Insights Section -->
+                        <VBox spacing="24.0">
+                            <children>
+                                <Label text="Spending Breakdown" style="-fx-font-size: 24px; -fx-font-weight: 800; -fx-text-fill: #F1F5F9;" />
+                                <HBox spacing="32.0">
+                                    <children>
+                                        <!-- Left Col: Category Progress Cards -->
+                                        <VBox fx:id="categoryCardsContainer" spacing="16.0" HBox.hgrow="ALWAYS" />
+                                        
+                                        <!-- Right Col: Recent Activity Hub -->
+                                        <VBox fx:id="widgetsContainer" spacing="24.0" minWidth="400.0" maxWidth="400.0" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+            
+            <!-- Quick Actions FAB -->
+            <VBox alignment="BOTTOM_RIGHT" pickOnBounds="false">
+               <padding>
+                  <Insets bottom="40.0" right="40.0" />
+               </padding>
+               <children>
+                  <StackPane fx:id="fabContainer" />
+               </children>
+            </VBox>
+         </children>
+      </StackPane>
+   </center>
+</BorderPane>

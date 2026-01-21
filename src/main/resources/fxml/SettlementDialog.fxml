@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<VBox prefWidth="400.0" spacing="15.0" style="-fx-background-color: -fx-color-bg-card; -fx-background-radius: 12;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.expenseshare.ui.controllers.SettlementController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label styleClass="label-header" text="Settle Up" />
+            <VBox HBox.hgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#handleCancel" style="-fx-background-color: transparent;">
+               <graphic>
+                  <FontIcon iconLiteral="fas-times" iconSize="16" />
+               </graphic>
+            </Button>
+         </children>
+      </HBox>
+      
+      <VBox spacing="5.0">
+         <children>
+             <Label styleClass="label-subheader" text="Paying To" />
+             <ComboBox fx:id="payeeCombo" maxWidth="Infinity" styleClass="combo-box" />
+         </children>
+      </VBox>
+      
+      <HBox alignment="CENTER_LEFT" spacing="10.0">
+         <children>
+             <FontIcon iconLiteral="fas-dollar-sign" iconSize="24" iconColor="#546e7a" />
+             <TextField fx:id="amountField" promptText="0.00" style="-fx-font-size: 24px; -fx-background-color: transparent; -fx-border-width: 0 0 2 0; -fx-border-color: #cfd8dc;" HBox.hgrow="ALWAYS" />
+         </children>
+      </HBox>
+      
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleCancel" styleClass="button-outline" text="Cancel" />
+            <Button mnemonicParsing="false" onAction="#handlePay" styleClass="button-primary" text="Pay" />
+         </children>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </HBox>
+   </children>
+</VBox>

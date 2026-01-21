@@ -1,0 +1,147 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.expenseshare:ExpenseSplitter >------------------
+[INFO] Building ExpenseSplitter 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ExpenseSplitter ---
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ ExpenseSplitter ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 27 source files to C:\Users\lalla merieme\.gemini\antigravity\scratch\ExpenseSplitter\target\classes
+[INFO] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/BalanceService.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/BalanceService.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[6,31] package com.itextpdf.kernel.pdf does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[7,31] package com.itextpdf.kernel.pdf does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[8,27] package com.itextpdf.layout does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[9,35] package com.itextpdf.layout.element does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[10,35] package com.itextpdf.layout.element does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[21,9] cannot find symbol
+  symbol:   class PdfWriter
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[21,32] cannot find symbol
+  symbol:   class PdfWriter
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[22,9] cannot find symbol
+  symbol:   class PdfDocument
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[22,31] cannot find symbol
+  symbol:   class PdfDocument
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[23,9] cannot find symbol
+  symbol:   class Document
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[23,33] cannot find symbol
+  symbol:   class Document
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[26,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[27,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[28,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[29,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[32,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[34,9] cannot find symbol
+  symbol:   class Table
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[34,27] cannot find symbol
+  symbol:   class Table
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[54,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[57,26] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[59,31] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[62,34] cannot find symbol
+  symbol:   class Paragraph
+  location: class com.expenseshare.service.ReportService
+[INFO] 22 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.647 s
+[INFO] Finished at: 2026-01-18T16:02:19+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project ExpenseSplitter: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[6,31] package com.itextpdf.kernel.pdf does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[7,31] package com.itextpdf.kernel.pdf does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[8,27] package com.itextpdf.layout does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[9,35] package com.itextpdf.layout.element does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[10,35] package com.itextpdf.layout.element does not exist
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[21,9] cannot find symbol
+[ERROR]   symbol:   class PdfWriter
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[21,32] cannot find symbol
+[ERROR]   symbol:   class PdfWriter
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[22,9] cannot find symbol
+[ERROR]   symbol:   class PdfDocument
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[22,31] cannot find symbol
+[ERROR]   symbol:   class PdfDocument
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[23,9] cannot find symbol
+[ERROR]   symbol:   class Document
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[23,33] cannot find symbol
+[ERROR]   symbol:   class Document
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[26,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[27,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[28,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[29,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[32,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[34,9] cannot find symbol
+[ERROR]   symbol:   class Table
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[34,27] cannot find symbol
+[ERROR]   symbol:   class Table
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[54,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[57,26] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[59,31] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] /C:/Users/lalla merieme/.gemini/antigravity/scratch/ExpenseSplitter/src/main/java/com/expenseshare/service/ReportService.java:[62,34] cannot find symbol
+[ERROR]   symbol:   class Paragraph
+[ERROR]   location: class com.expenseshare.service.ReportService
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

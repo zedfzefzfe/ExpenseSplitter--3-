@@ -1,0 +1,2949 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.expenseshare:ExpenseSplitter >------------------
+[INFO] Building ExpenseSplitter 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> javafx:0.0.8:run (default-cli) > process-classes @ ExpenseSplitter >>>
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ExpenseSplitter ---
+[INFO] Copying 11 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ ExpenseSplitter ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< javafx:0.0.8:run (default-cli) < process-classes @ ExpenseSplitter <<<
+[INFO] 
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- javafx:0.0.8:run (default-cli) @ ExpenseSplitter ---
+Login button clicked
+mvn : SLF4J: No SLF4J 
+providers were found.
+Au caractère Ligne:1 : 30
++ mvn clean compile; if 
+($?) { mvn javafx:run > 
+final_app.log 2>&1 }
++                         
+     ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (S  
+  LF4J: No SLF4J provid   
+ ers were found.:Strin    
+g) [], RemoteExceptio    n
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+SLF4J: Defaulting to 
+no-operation (NOP) logger 
+implementation
+SLF4J: See http://www.slf4
+j.org/codes.html#noProvide
+rs for further details.
+SLF4J: Class path 
+contains SLF4J bindings 
+targeting slf4j-api 
+versions prior to 1.8.
+SLF4J: Ignoring binding 
+found at [jar:file:/C:/Use
+rs/lalla%20merieme/.m2/rep
+ository/org/slf4j/slf4j-si
+mple/1.7.36/slf4j-simple-1
+.7.36.jar!/org/slf4j/impl/
+StaticLoggerBinder.class]
+SLF4J: See http://www.slf4
+j.org/codes.html#ignoredBi
+ndings for an explanation.
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Login button clicked
+Login Successful: test
+CRITICAL ERROR: Failed to 
+load view: 
+/fxml/DashboardView.fxml
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/DashboardView.
+fxml:65
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2700)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.Illeg
+alArgumentException: 
+Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	... 24 more
+ROOT CAUSE:
+java.lang.IllegalArgumentE
+xception: Invalid path.
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:196)
+	at javafx.fxml@21.0.1/com
+.sun.javafx.fxml.expressio
+n.KeyPath.parse(KeyPath.ja
+va:96)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.resolvePrefixedValue(FXM
+LLoader.java:455)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processValue(FXMLLoader.
+java:375)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processPropertyAttribute
+(FXMLLoader.java:337)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processInstancePropertyA
+ttributes(FXMLLoader.java:
+248)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processEndElement(F
+XMLLoader.java:780)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sEndElement(FXMLLoader.jav
+a:2969)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2654)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+lambda$handleLogin$2(Login
+Controller.java:69)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.Composit
+eEventHandler.dispatchBubb
+lingEvent(CompositeEventHa
+ndler.java:86)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:232)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventHan
+dlerManager.dispatchBubbli
+ngEvent(EventHandlerManage
+r.java:189)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.BasicEve
+ntDispatcher.dispatchEvent
+(BasicEventDispatcher.java
+:58)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventDis
+patchChainImpl.dispatchEve
+nt(EventDispatchChainImpl.
+java:114)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEventImpl(EventUtil.
+java:74)
+	at javafx.base@21.0.1/com
+.sun.javafx.event.EventUti
+l.fireEvent(EventUtil.java
+:54)
+	at javafx.base@21.0.1/jav
+afx.event.Event.fireEvent(
+Event.java:198)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.EventHe
+lper.fireEvent(EventHelper
+.java:219)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.fi
+reEvent(Task.java:1332)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task.se
+tState(Task.java:725)
+	at javafx.graphics@21.0.1
+/javafx.concurrent.Task$Ta
+skCallable.lambda$call$1(T
+ask.java:1410)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)

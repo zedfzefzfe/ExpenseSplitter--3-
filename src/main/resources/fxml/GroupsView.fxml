@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane prefHeight="700.0" prefWidth="1000.0" style="-fx-background-color: -fx-color-bg-base;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.expenseshare.ui.controllers.GroupsController">
+   <left>
+       <fx:include source="Sidebar.fxml" />
+   </left>
+   
+   <center>
+      <ScrollPane fitToWidth="true" style="-fx-background-color: #0F172A; -fx-background: transparent; -fx-padding: 0; -fx-focus-color: transparent; -fx-border-color: transparent;">
+         <content>
+            <VBox fx:id="mainContentVBox" spacing="40.0" style="-fx-background-color: #0F172A;">
+               <padding>
+                  <Insets bottom="50.0" left="50.0" right="50.0" top="50.0" />
+               </padding>
+               <children>
+                  <!-- Header -->
+                  <HBox alignment="CENTER_LEFT" spacing="20.0">
+                     <children>
+                        <VBox HBox.hgrow="ALWAYS" spacing="8.0">
+                           <children>
+                              <Label text="Your Groups" style="-fx-font-size: 36px; -fx-font-weight: 900; -fx-text-fill: #F1F5F9;" />
+                              <Label text="Manage your shared expenses with friends and family" style="-fx-font-size: 16px; -fx-text-fill: #94A3B8;" />
+                           </children>
+                        </VBox>
+                        <Button text="CREATE NEW GROUP" onAction="#handleCreateGroup"
+                                style="-fx-background-color: #6366F1; -fx-text-fill: white; -fx-font-size: 13px; -fx-font-weight: 800; -fx-padding: 14px 28px; -fx-background-radius: 12px; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(99,102,241,0.4), 15, 0, 0, 6);">
+                           <graphic>
+                               <FontIcon iconLiteral="fas-plus" iconColor="white" iconSize="12"/>
+                           </graphic>
+                        </Button>
+                     </children>
+                  </HBox>
+                  
+                  <!-- Groups Grid -->
+                  <FlowPane fx:id="groupsContainer" hgap="30.0" vgap="30.0" prefWrapLength="1100.0" style="-fx-background-color: transparent;">
+                     <!-- Group Cards will be added here dynamically -->
+                  </FlowPane>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </center>
+</BorderPane>

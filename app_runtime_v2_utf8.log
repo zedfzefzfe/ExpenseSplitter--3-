@@ -1,0 +1,326 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.expenseshare:ExpenseSplitter >------------------
+[INFO] Building ExpenseSplitter 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> javafx:0.0.8:run (default-cli) > process-classes @ ExpenseSplitter >>>
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ExpenseSplitter ---
+[INFO] Copying 11 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ ExpenseSplitter ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< javafx:0.0.8:run (default-cli) < process-classes @ ExpenseSplitter <<<
+[INFO] 
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- javafx:0.0.8:run (default-cli) @ ExpenseSplitter ---
+mvn : CRITICAL ERROR: 
+Failed to load view: 
+/fxml/LoginView.fxml
+Au caractère Ligne:1 : 1
++ mvn javafx:run > 
+app_runtime_v2.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpe    cified: 
+(CRITICA    L 
+ERROR:.../Logi    
+nView.fxml:Strin    g) 
+[], RemoteExc    eption
+    + FullyQualified    
+ErrorId : Native    
+CommandError
+ 
+javafx.fxml.LoadException:
+ 
+/C:/Users/lalla%20merieme/
+.gemini/antigravity/scratc
+h/ExpenseSplitter/target/c
+lasses/fxml/LoginView.fxml
+:14
+
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.constr
+uctLoadException(FXMLLoade
+r.java:2722)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processAttribute(FX
+MLLoader.java:946)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Instan
+ceDeclarationElement.proce
+ssAttribute(FXMLLoader.jav
+a:983)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processStartElement(FXML
+Loader.java:230)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processStartElement
+(FXMLLoader.java:757)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sStartElement(FXMLLoader.j
+ava:2853)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2649)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.Expen
+seSplitterFX.start(Expense
+SplitterFX.java:18)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.LauncherImpl.lambda$laun
+chApplication1$9(LauncherI
+mpl.java:839)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runA
+ndWait$12(PlatformImpl.jav
+a:483)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: java.lang.refle
+ct.InvocationTargetExcepti
+on
+	at java.base/jdk.internal
+.reflect.NativeConstructor
+AccessorImpl.newInstance0(
+Native Method)
+	at java.base/jdk.internal
+.reflect.NativeConstructor
+AccessorImpl.newInstance(N
+ativeConstructorAccessorIm
+pl.java:77)
+	at java.base/jdk.internal
+.reflect.DelegatingConstru
+ctorAccessorImpl.newInstan
+ce(DelegatingConstructorAc
+cessorImpl.java:45)
+	at java.base/java.lang.re
+flect.Constructor.newInsta
+nceWithCaller(Constructor.
+java:500)
+	at java.base/java.lang.re
+flect.Constructor.newInsta
+nce(Constructor.java:481)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processAttribute(FX
+MLLoader.java:941)
+	... 19 more
+Caused by: 
+java.lang.Error: 
+Unresolved compilation 
+problems: 
+	The import 
+com.expenseshare.model 
+cannot be resolved
+	The import com.expensesha
+re.service.AuthService 
+cannot be resolved
+	The import 
+com.expenseshare.util 
+cannot be resolved
+	AuthService cannot be 
+resolved to a type
+	AuthService cannot be 
+resolved to a type
+	AuthService cannot be 
+resolved to a type
+	User cannot be resolved 
+to a type
+	User cannot be resolved 
+to a type
+	User cannot be resolved 
+to a type
+	AuthService cannot be 
+resolved to a type
+
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+<init>(LoginController.jav
+a:3)
+	... 25 more
+ROOT CAUSE:
+java.lang.reflect.Invocati
+onTargetException
+	at java.base/jdk.internal
+.reflect.NativeConstructor
+AccessorImpl.newInstance0(
+Native Method)
+	at java.base/jdk.internal
+.reflect.NativeConstructor
+AccessorImpl.newInstance(N
+ativeConstructorAccessorIm
+pl.java:77)
+	at java.base/jdk.internal
+.reflect.DelegatingConstru
+ctorAccessorImpl.newInstan
+ce(DelegatingConstructorAc
+cessorImpl.java:45)
+	at java.base/java.lang.re
+flect.Constructor.newInsta
+nceWithCaller(Constructor.
+java:500)
+	at java.base/java.lang.re
+flect.Constructor.newInsta
+nce(Constructor.java:481)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processAttribute(FX
+MLLoader.java:941)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Instan
+ceDeclarationElement.proce
+ssAttribute(FXMLLoader.jav
+a:983)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$Elemen
+t.processStartElement(FXML
+Loader.java:230)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader$ValueE
+lement.processStartElement
+(FXMLLoader.java:757)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.proces
+sStartElement(FXMLLoader.j
+ava:2853)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2649)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.loadIm
+pl(FXMLLoader.java:2563)
+	at javafx.fxml@21.0.1/jav
+afx.fxml.FXMLLoader.load(F
+XMLLoader.java:2531)
+	at com.expenseshare.ui.Sc
+eneManager.loadView(SceneM
+anager.java:82)
+	at com.expenseshare.ui.Sc
+eneManager.switchView(Scen
+eManager.java:43)
+	at com.expenseshare.Expen
+seSplitterFX.start(Expense
+SplitterFX.java:18)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.LauncherImpl.lambda$laun
+chApplication1$9(LauncherI
+mpl.java:839)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runA
+ndWait$12(PlatformImpl.jav
+a:483)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$10(PlatformImpl.java:
+456)
+	at java.base/java.securit
+y.AccessController.doPrivi
+leged(AccessController.jav
+a:399)
+	at javafx.graphics@21.0.1
+/com.sun.javafx.applicatio
+n.PlatformImpl.lambda$runL
+ater$11(PlatformImpl.java:
+455)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.InvokeLa
+terDispatcher$Future.run(I
+nvokeLaterDispatcher.java:
+95)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication._runLoop(Native
+ Method)
+	at javafx.graphics@21.0.1
+/com.sun.glass.ui.win.WinA
+pplication.lambda$runLoop$
+3(WinApplication.java:185)
+	at java.base/java.lang.Th
+read.run(Thread.java:840)
+Caused by: 
+java.lang.Error: 
+Unresolved compilation 
+problems: 
+	The import 
+com.expenseshare.model 
+cannot be resolved
+	The import com.expensesha
+re.service.AuthService 
+cannot be resolved
+	The import 
+com.expenseshare.util 
+cannot be resolved
+	AuthService cannot be 
+resolved to a type
+	AuthService cannot be 
+resolved to a type
+	AuthService cannot be 
+resolved to a type
+	User cannot be resolved 
+to a type
+	User cannot be resolved 
+to a type
+	User cannot be resolved 
+to a type
+	AuthService cannot be 
+resolved to a type
+
+	at com.expenseshare.ui.co
+ntrollers.LoginController.
+<init>(LoginController.jav
+a:3)
+	... 25 more
